@@ -10,6 +10,15 @@ An emergency dispatch coordination platform that models how a citizen's report b
 
 </div>
 
+## Try it
+
+| | |
+|---|---|
+| **Website** | [www.najda.tech](https://www.najda.tech). Register as a citizen with your email or Google |
+| **Android app** | [Download najda-latest.apk](https://github.com/youssefry01/najda/releases/latest/download/najda-latest.apk). Android may warn you, because the app does not come from the Play Store |
+| **Without an account** | [NAJDA mobile demo](https://github.com/abdelrahmanzaher74/NAJDA-Mobile-App-demo), a small version that runs on simulated data |
+| **Video** | [The idea of the project, explained](https://lnkd.in/p/eTQAxBZ4) (LinkedIn) |
+
 ---
 
 ## What this is

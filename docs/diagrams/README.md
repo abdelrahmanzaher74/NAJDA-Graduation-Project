@@ -1,9 +1,7 @@
 # Diagrams
 
 PNG renderings of every diagram used in
-[`../NAJDA_Software_Engineering_Documentation.pdf`](../NAJDA_Software_Engineering_Documentation.pdf). All files are
-generated; edit the sources in [`../uml_scripts/`](../uml_scripts/README.md) and re-render rather than changing the
-images by hand. The "Section" column gives the chapter of the PDF where each diagram appears.
+[`NAJDA Software Engineering Documentation.pdf`](../NAJDA%20Software%20Engineering%20Documentation.pdf). The "Section" column gives the chapter of the PDF where each diagram appears.
 
 ## Use-case diagrams
 
